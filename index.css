@@ -1,0 +1,21 @@
+h1{
+color: aquamarine;
+text-align: center;
+font-size: 50px;    
+}
+.web{
+color: gray;
+text-align: center;
+font-style: italic;    
+}
+#btn{
+background-color: blueviolet;
+border: none;
+color: white;
+padding: 15px;
+border-radius: 12px;
+cursor: pointer;    
+}
+#btn:hover{
+background-color: darkblue;    
+}
